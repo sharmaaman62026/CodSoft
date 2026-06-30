@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #a99191;
+    display:flex;
+    flex-direction: column;
+}
+
+
+#Navbar{
+    margin-top: 5px;
+    height: 10vh;
+    width: 99%;
+    /* background-color: rgb(158, 174, 37); */
+    padding: 9px 0px 5px 0px;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.div{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-decoration: none;
+    /* background-color: #d88989; */
+    margin-left: 2vw;   
+    padding:5px;
+    gap:18px;
+}
+#Logo{
+    height: 10vh;
+    width: 5vw;
+    border-radius: 50%;
+}
+
+
+#Navbar_Info{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 3vw;
+    padding:5px;
+    cursor: pointer;
+}
+
+#Main-Section {
+    position: fixed;
+    top: 13vh;            /* Starts right below the navbar */
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* Fixed Dimensions */
+    width: 90vw;          
+    height: 80vh;         /* Fixed height preventing it from hitting the footer */
+    
+    /* background-color: white;  */
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 5px solid #cccccc8b;
+   
+
+    /* Overflow control */
+    overflow-y: auto;     /* Adds a vertical scrollbar ONLY if content overflows */
+    overflow-x: hidden;   /* Keeps it tidy horizontally */
+}
+#Introduction{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+
+    /* background-color: #8ad889;   */
+}
+#Intro_Text{
+    /* background-color: #9a89d8; */
+    width: 60%;
+}
+#Profile_Pic_Container{
+    background-color: #d88989;
+    padding: 10px;
+}
+#Profile_Pic{
+    height: 70vh;
+    width: 25vw;
+    border-radius: 10px;
+}
+
+.tab-content {
+    display: none;       
+}
+
+.tab-content.active {
+    display: block;     
+}
+
+#descriptionbox{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 20px;
+}
+.description{
+    border: 2px solid black;
+    padding: 10px;
+}
+#contact{
+    line-height: 2;
+    text-decoration: none;
+}
+
+
+#Footer{
+    height:5vh;
+    width: 99%;
+    /* background-color: green; */
+    padding: 9px 0px 5px 0px;
+    position: fixed;
+    bottom: 0;
+}
+
+#Footer_Inside{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    text-decoration: none;
+    /* background-color: #d88989; */
+    gap: 28px;
+    
+}
